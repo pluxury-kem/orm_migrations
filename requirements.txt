@@ -1,0 +1,2 @@
+Django==6.0a1
+psycopg2-binary==2.8.6
